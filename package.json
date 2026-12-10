@@ -1,0 +1,15 @@
+{
+  "name": "semsec-tiktok-callback",
+  "version": "1.0.0",
+  "description": "TikTok OAuth callback logger for SemSec",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
